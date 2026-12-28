@@ -136,11 +136,31 @@ and I solve problems for fun when neither of those is cooperating.
 <table>
 <tr>
 <td width="50%">
+  <a href="https://github.com/mohitsaini7407/OrgImpact">
+    <picture>
+      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-OrgImpact-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-OrgImpact-light.svg">
+      <img src="assets/card-OrgImpact-dark.svg" width="420" alt="OrgImpact">
+    </picture>
+  </a>
+</td>
+<td width="50%">
+  <a href="https://github.com/mohitsaini7407/MenixJobAI_Ext">
+    <picture>
+      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-MenixJobAI_Ext-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-MenixJobAI_Ext-light.svg">
+      <img src="assets/card-MenixJobAI_Ext-dark.svg" width="420" alt="MenixJobAI_Ext">
+    </picture>
+  </a>
+</td>
+</tr>
+<tr>
+<td width="50%">
   <a href="https://github.com/mohitsaini7407/disasterguard/">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-disasterguard-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-disasterguard-light.svg">
-      <img src="assets/disasterguard.svg" width="420" alt="disasterguard">
+      <img src="assets/card-disasterguard-dark.svg" width="420" alt="disasterguard">
     </picture>
   </a>
 </td>
@@ -148,8 +168,8 @@ and I solve problems for fun when neither of those is cooperating.
   <a href="https://github.com/mohitsaini7407/menix-full-stack">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-menix-full-stack-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-menix-light.svg">
-      <img src="assets/menix-full-stack.svg" width="420" alt="menix-full-stack">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-menix-full-stack-light.svg">
+      <img src="assets/card-menix-full-stack-dark.svg" width="420" alt="menix-full-stack">
     </picture>
   </a>
 </td>
